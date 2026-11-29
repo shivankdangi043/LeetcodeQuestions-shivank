@@ -1,47 +1,26 @@
 class Solution {
-    public List<List<Integer>> threeSum(int[] arr) {
-        
-        Arrays.sort(arr);
-         List<List<Integer>> ans = new ArrayList<>();
-        int n = arr.length;
-        for(int i = 0 ; i < n ; i++ ){
-
-             if( i > 0 && arr[i-1] == arr[i] ) continue;
-             
-              int j = i+1;
-              int k = n-1;
-
-              while( j < k ){
-               
-                int sum = arr[i]+arr[j]+arr[k];
+    public List<List<Integer>> threeSum(int[] nums) {
+        Set<List<Integer>> ans = new HashSet<>();
+        int n = nums.length;
+        for(int i = 0 ; i < n ; i++){
+            Set<Integer> temp = new HashSet<>();
+            for(int j = i+1 ; j < n ; j++){
                 
+                int currSum = nums[i]+nums[j];
+                int rem = -1*currSum;
 
-                if(sum > 0 ){
-                    k--;
-                }else if( sum < 0){
-                    j++;
+                if(temp.contains(rem)){
+                     ArrayList<Integer> t = new ArrayList<>(Arrays.asList(nums[i] , nums[j] , rem));
+                     Collections.sort(t);
+                     ans.add(t);     
                 }
-                else{
-                    List<Integer> temp = new ArrayList<>();
-                    temp.add(arr[i]);
-                    temp.add(arr[j]);
-                    temp.add(arr[k]);
-                    ans.add(temp);
-                    j++;
-                    k--;
-                    while (j < k && arr[j] == arr[j - 1]) {
-                        j++;
-                    }
-                    while (j < k && arr[k] == arr[k + 1]) {
-                        k--;
-                    }
-    
-                 }
-                 
-              }
 
+                temp.add(nums[j]);
+
+              
+            }
         }
 
-        return ans;
+        return new ArrayList<>(ans);
     }
 }
