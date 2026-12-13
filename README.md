@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0349-intersection-of-two-arrays) |
 | [1480-running-sum-of-1d-array](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/1480-running-sum-of-1d-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Prefix Sum
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0075-sort-colors) |
+| [0349-intersection-of-two-arrays](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0349-intersection-of-two-arrays) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Simulation
 |  |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0349-intersection-of-two-arrays) |
 ## Matrix
 |  |
 | ------- |
@@ -59,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0349-intersection-of-two-arrays) |
 ## Quicksort
 |  |
 | ------- |
@@ -75,4 +79,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0128-longest-consecutive-sequence) |
+## Binary Search
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
