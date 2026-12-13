@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0349-intersection-of-two-arrays) |
+| [2351-first-letter-to-appear-twice](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/2351-first-letter-to-appear-twice) |
 ## Matrix
 |  |
 | ------- |
@@ -90,4 +91,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0202-happy-number) |
+## String
+|  |
+| ------- |
+| [2351-first-letter-to-appear-twice](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/2351-first-letter-to-appear-twice) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2351-first-letter-to-appear-twice](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/2351-first-letter-to-appear-twice) |
+## Counting
+|  |
+| ------- |
+| [2351-first-letter-to-appear-twice](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/2351-first-letter-to-appear-twice) |
 <!---LeetCode Topics End-->
