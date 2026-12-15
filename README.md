@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0015-3sum) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0075-sort-colors) |
 | [0202-happy-number](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0349-intersection-of-two-arrays) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/2351-first-letter-to-appear-twice) |
 ## Bit Manipulation
 |  |
@@ -105,4 +107,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2351-first-letter-to-appear-twice](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/2351-first-letter-to-appear-twice) |
+## String Matching
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
