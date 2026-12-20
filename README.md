@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0349-intersection-of-two-arrays) |
 | [1480-running-sum-of-1d-array](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/1748-sum-of-unique-elements) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0349-intersection-of-two-arrays) |
+| [1512-number-of-good-pairs](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/1748-sum-of-unique-elements) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2351-first-letter-to-appear-twice](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/2351-first-letter-to-appear-twice) |
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0048-rotate-image) |
 | [0202-happy-number](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/0202-happy-number) |
+| [1512-number-of-good-pairs](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -108,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [1512-number-of-good-pairs](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/1748-sum-of-unique-elements) |
 | [2351-first-letter-to-appear-twice](https://github.com/shivankdangi043/LeetcodeQuestions-shivank/tree/master/2351-first-letter-to-appear-twice) |
 ## String Matching
